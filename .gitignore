@@ -1,0 +1,122 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local server files
+.htaccess
+.well-known/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/coverage/
+frontend/*.local
+
+# WordPress local configuration and generated files
+wordpress/wp-config.php
+wordpress/wp-config-*.php
+wordpress/.htaccess
+wordpress/.maintenance
+wordpress/.user.ini
+wordpress/wp-content/debug.log
+wordpress/wp-content/index.php
+wordpress/wp-content/uploads/
+wordpress/wp-content/cache/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/languages/
+wordpress/wp-content/backup*/
+wordpress/wp-content/backups/
+wordpress/wp-content/ai1wm-backups/
+wordpress/wp-content/advanced-cache.php
+wordpress/wp-content/object-cache.php
+wordpress/wp-content/db.php
+wordpress/wp-content/wp-cache-config.php
+
+# WordPress core files installed locally by MAMP/WordPress.
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/index.php
+wordpress/license.txt
+wordpress/readme.html
+wordpress/xmlrpc.php
+wordpress/wp-*.php
+
+# Ignore installed WordPress plugins/themes, but keep project-owned ones.
+wordpress/wp-content/plugins/*
+!wordpress/wp-content/plugins/shawarma-core/
+!wordpress/wp-content/plugins/shawarma-core/**
+
+wordpress/wp-content/themes/*
+!wordpress/wp-content/themes/headless-empty/
+!wordpress/wp-content/themes/headless-empty/**
+
+# Optional build/dependency output inside the custom plugin.
+wordpress/wp-content/plugins/shawarma-core/vendor/
+wordpress/wp-content/plugins/shawarma-core/node_modules/
+wordpress/wp-content/plugins/shawarma-core/dist/
+
+# Legacy folder name used before the docs-aligned wordpress/ folder.
+backend/wp-config.php
+backend/wp-config-*.php
+backend/.htaccess
+backend/.maintenance
+backend/.user.ini
+backend/wp-content/debug.log
+backend/wp-content/index.php
+backend/wp-content/uploads/
+backend/wp-content/cache/
+backend/wp-content/upgrade/
+backend/wp-content/languages/
+backend/wp-content/backup*/
+backend/wp-content/backups/
+backend/wp-content/ai1wm-backups/
+backend/wp-content/advanced-cache.php
+backend/wp-content/object-cache.php
+backend/wp-content/db.php
+backend/wp-content/wp-cache-config.php
+backend/wp-admin/
+backend/wp-includes/
+backend/index.php
+backend/license.txt
+backend/readme.html
+backend/xmlrpc.php
+backend/wp-*.php
+backend/wp-content/plugins/*
+!backend/wp-content/plugins/shawarma-core/
+!backend/wp-content/plugins/shawarma-core/**
+backend/wp-content/themes/*
+!backend/wp-content/themes/headless-empty/
+!backend/wp-content/themes/headless-empty/**
+
+# Database dumps and local backups
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
