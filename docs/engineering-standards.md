@@ -58,6 +58,16 @@ WordPress layering:
 - Keep side effects in hooks, API functions, or route-level components, not inside low-level UI components.
 - Prefer accessible HTML controls before custom controls.
 
+## Frontend tooling standards
+
+- Use ESLint flat config for code-quality rules.
+- Use TypeScript-aware ESLint rules for frontend source files.
+- Use React, React Hooks, React Refresh, and JSX accessibility lint rules.
+- Use Prettier for formatting, and keep formatting concerns out of ESLint with `eslint-config-prettier`.
+- Do not use the full Airbnb preset by default. Airbnb is useful to know, but this project uses a lighter modern stack that works better with Vite, TypeScript, ESLint flat config, and Prettier.
+- Use Node 22 LTS locally and in CI unless the project intentionally upgrades.
+- Do not commit IDE-specific `.idea` settings. Prefer shared project files like `.editorconfig`, `.prettierrc.json`, and `eslint.config.js`.
+
 ## Accessibility
 
 - Use semantic HTML: `main`, `section`, `article`, `nav`, `header`, `footer`, `button`, `form`, `label`.

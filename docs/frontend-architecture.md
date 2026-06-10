@@ -89,6 +89,33 @@ Use Zustand for cart only. Cart state: items, add item, remove item, update quan
 
 Use React Hook Form + Zod for checkout validation.
 
+## Code quality tooling
+
+Use ESLint and Prettier together:
+
+- ESLint checks code quality, React rules, React Hooks rules, TypeScript-aware rules, React Refresh rules, and JSX accessibility rules.
+- Prettier formats code consistently.
+- `eslint-config-prettier` disables ESLint rules that conflict with Prettier formatting.
+- The project uses ESLint flat config in `frontend/eslint.config.js`.
+- The project does not use the full Airbnb preset by default. The selected stack is more compatible with modern Vite, TypeScript, ESLint flat config, and Prettier.
+
+Recommended local commands:
+
+```bash
+npm run lint
+npm run typecheck
+npm run format:check
+npm run build
+```
+
+Use Node 22 LTS for frontend work. The root `.nvmrc` points to Node 22.
+
+For WebStorm:
+- Enable ESLint using the project package in `frontend/node_modules`.
+- Enable Prettier using the project package in `frontend/node_modules`.
+- Use project-level `.editorconfig` settings.
+- Do not commit `.idea` workspace settings.
+
 ## Environment files
 
 Local `.env.local`:
