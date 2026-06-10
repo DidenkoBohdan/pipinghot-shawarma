@@ -32,6 +32,25 @@ Every time Codex changes code:
 4. Test manually in browser.
 5. Commit only when you understand the change.
 
+## Commit message style
+
+Use this format:
+
+```txt
+type: short imperative summary
+```
+
+Examples:
+
+```txt
+feat: add headless WordPress theme
+fix: preserve REST access during theme redirect
+docs: document engineering standards
+review: address checkout validation feedback
+```
+
+Common types: `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`, `ci`, `build`, `perf`, `review`.
+
 ## Useful commands
 
 ```bash
@@ -46,7 +65,7 @@ npm run typecheck
 git status
 git diff
 git add .
-git commit -m "message"
+git commit -m "docs: update project workflow"
 ```
 
 ## Suggested prompts

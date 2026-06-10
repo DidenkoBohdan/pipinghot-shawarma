@@ -6,14 +6,15 @@ Before working on the project, read these files in this order:
 
 1. `project-overview.md`
 2. `architecture.md`
-3. `local-development-mamp-pro.md`
-4. `wordpress-backend.md`
-5. `frontend-architecture.md`
-6. `api-spec.md`
-7. `deployment.md`
-8. `github-actions.md`
-9. `codex-workflow.md`
-10. `mvp-20-step-plan.md`
+3. `engineering-standards.md`
+4. `local-development-mamp-pro.md`
+5. `wordpress-backend.md`
+6. `frontend-architecture.md`
+7. `api-spec.md`
+8. `deployment.md`
+9. `github-actions.md`
+10. `codex-workflow.md`
+11. `mvp-20-step-plan.md`
 
 ## What this project is
 
